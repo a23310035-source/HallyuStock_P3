@@ -1,0 +1,13 @@
+sku,nombre,categoria,grupo,arquetipo,demanda_base,costo_unitario,precio_venta,lead_time_dias,proveedor
+ALB-001,Álbum 'Golden Era' - Grupo A,Álbum,Grupo A,pico,120,260.0,549.0,45,Distribuidor KR
+PCD-002,Set de photocards - Grupo A,Photocard,Grupo A,pico,210,45.0,149.0,30,Distribuidor KR
+LST-003,Lightstick oficial - Grupo A,Lightstick,Grupo A,estable,38,680.0,1290.0,60,Distribuidor KR
+ALB-004,Álbum 'Neon Bloom' - Grupo B,Álbum,Grupo B,ascenso,70,245.0,529.0,45,Distribuidor KR
+PCD-005,Set de photocards - Grupo B,Photocard,Grupo B,ascenso,130,42.0,139.0,30,Distribuidor KR
+LST-006,Lightstick oficial - Grupo B,Lightstick,Grupo B,ascenso,26,710.0,1350.0,60,Distribuidor KR
+ALB-007,Álbum 'Last Winter' - Grupo C,Álbum,Grupo C,declive,95,250.0,499.0,45,Distribuidor KR
+MER-008,Hoodie oficial - Grupo C,Ropa,Grupo C,declive,34,420.0,899.0,55,Distribuidor KR
+ALB-009,Álbum debut - Solista D,Álbum,Solista D,ascenso,45,240.0,519.0,45,Distribuidor KR
+MER-010,Set de pósters - Grupo A,Papelería,Grupo A,pico,88,38.0,119.0,25,Mayorista MX
+ACC-011,Llaveros K-pop (surtido),Accesorio,Genérico,estable,160,22.0,79.0,20,Mayorista MX
+ACC-012,Stickers K-pop (surtido),Accesorio,Genérico,estable,240,9.0,35.0,15,Mayorista MX
