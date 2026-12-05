@@ -1,0 +1,18 @@
+digraph G { rankdir=TB; nodesep=.35; ranksep=.32; node[fontname="Helvetica",fontsize=11,style=filled,fillcolor="#eef3fa",color="#2a4d7a"]; edge[color="#333333"];
+ini[label="Inicio",shape=ellipse,fillcolor="#d5f5e3"];
+gen[label="¿Existen raw/texto y raw/series?",shape=diamond,fillcolor="#fdf2d0"];
+run[label="Ejecutar generar_datos_p3.py\n(usa historial del avance 2 si existe)",shape=box];
+aud[label="5.1 Cargar 300 wav\nnormalizar 8 kHz y 0.8 s\nMFCC, RMS, ZCR, centroide",shape=box];
+txt[label="5.2 Limpiar 600 comentarios\nstopwords + stemming\nmatriz TF-IDF",shape=box];
+img[label="5.3 1,000 imágenes\n64x64 gris, píxeles y HOG",shape=box];
+proc[label="Guardar matrices en processed/\n(Parquet / NPZ)",shape=cylinder,fillcolor="#d5d8dc"];
+red[label="6 Reducción de dimensión\nPCA (audio, HOG) · NMF (TF-IDF)\nICA (mezcla de voces) · LDA + clasificadores",shape=box];
+ser[label="7 Serie diaria de ventas\nACF / PACF → AR(p)\ndescomposición, ADF y KPSS",shape=box];
+est[label="¿Estacionaria?",shape=diamond,fillcolor="#fdf2d0"];
+dif[label="Diferenciar (d=1, D=1 s=7)",shape=box];
+mod[label="Ajustar ARIMA / SARIMA / SARIMAX\n80 % entrenamiento",shape=box];
+sel[label="Elegir menor AIC\nMAE, RMSE en 20 % prueba\nLjung-Box de residuos",shape=box];
+fc[label="Reajustar con toda la serie\npronóstico nov-2026 + IC 95 %",shape=box];
+cur[label="Guardar en curated/\n+ actualizar catálogo",shape=cylinder,fillcolor="#f7dc6f"];
+fin[label="Fin",shape=ellipse,fillcolor="#d5f5e3"];
+ini->gen; gen->run[label=" no"]; gen->aud[label=" sí"]; run->aud; aud->txt->img->proc->red->ser->est; est->dif[label=" no"]; dif->est; est->mod[label=" sí"]; mod->sel->fc->cur->fin; red->cur[style=dashed,label=" componentes,\n temas, señales"]; }

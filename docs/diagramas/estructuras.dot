@@ -1,0 +1,16 @@
+digraph G { rankdir=TB; nodesep=.2; ranksep=.35; node[fontname="Helvetica",fontsize=10,shape=record,style=filled,fillcolor="#eef3fa",color="#2a4d7a"];
+wav[label="{raw/audio/*.wav|300 archivos · 8 kHz}",fillcolor="#e8c39e"];
+y[label="{dict clips|clave: '0_theo_0' → ndarray float32 (6,400)}"];
+xa[label="{DataFrame X_audio (300 × 35)|clip · digito · hablante|mfcc1_m … mfcc13_s|rms · zcr · centroide (m, s)}"];
+csv[label="{raw/texto/comentarios_clientes.csv|600 filas}",fillcolor="#e8c39e"];
+com[label="{DataFrame com|texto · tokens (list) · limpio (str)}"];
+tf[label="{scipy.sparse CSR X_txt (600 × 706)|valores TF-IDF ≥ 0}"];
+wh[label="{NMF|W (600 × 6) peso de tema por comentario|H (6 × 706) peso de palabra por tema}",fillcolor="#f7dc6f"];
+png[label="{raw/imagenes/clase/*.png|1,000 · 28×28}",fillcolor="#e8c39e"];
+im[label="{ndarray img64 (1000 × 64 × 64)}"];
+px[label="{X_pix (1000 × 4,096)|X_hog (1000 × 1,764)}"];
+lda[label="{Pipeline sklearn|StandardScaler → PCA/LDA → clasificador}",fillcolor="#f7dc6f"];
+sr[label="{pd.Series serie|DatetimeIndex diario (1,400)|unidades int}"];
+ex[label="{DataFrame X_all (1400 × 4)|concierto_pre · concierto_post|promocion · diciembre}"];
+js[label="{JSON pronostico_nov2026|unidades_esperadas · intervalo_95 · dia_pico}",fillcolor="#f7dc6f"];
+wav->y->xa; csv->com->tf->wh; png->im->px->lda; xa->lda; sr->js; ex->js; }

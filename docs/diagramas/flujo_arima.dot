@@ -1,0 +1,15 @@
+digraph G { rankdir=TB; nodesep=.3; ranksep=.3; node[fontname="Helvetica",fontsize=11,style=filled,fillcolor="#eef3fa",color="#2a4d7a",shape=box]; 
+a[label="Serie y_t (1,400 días)",shape=ellipse,fillcolor="#d5f5e3"];
+b[label="PACF hasta rezago 14\np = último rezago con |PACF| > 1.96/√n"];
+c[label="Ajustar AR(p) con constante y tendencia"];
+d[label="Separar 80 / 20 respetando el orden"];
+e[label="Para cada modelo m en {ARIMA(p,1,1), ARIMA(2,1,2),\nSARIMA(1,1,1)(1,1,1)7, SARIMAX + eventos}"];
+f[label="Ajustar m por máxima verosimilitud (Kalman)"];
+g[label="Pronóstico a un paso y a todo el horizonte\nMAE, RMSE, AIC, Ljung-Box"];
+h[label="¿Quedan modelos?",shape=diamond,fillcolor="#fdf2d0"];
+i[label="Mejor = menor AIC"];
+j[label="¿Ljung-Box p > 0.05?",shape=diamond,fillcolor="#fdf2d0"];
+k[label="Revisar órdenes p, q, P, Q",fillcolor="#fadbd8"];
+l[label="Reajustar con 100 % de los datos\n2,000 trayectorias simuladas → IC del total mensual"];
+m[label="Pronóstico + decisión de compras y personal",shape=ellipse,fillcolor="#d5f5e3"];
+a->b->c->d->e->f->g->h; h->e[label=" sí"]; h->i[label=" no"]; i->j; j->k[label=" no"]; k->e; j->l[label=" sí"]; l->m; }

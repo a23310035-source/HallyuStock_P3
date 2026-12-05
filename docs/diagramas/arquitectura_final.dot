@@ -1,0 +1,12 @@
+digraph G { rankdir=LR; nodesep=.25; ranksep=.45; compound=true;
+node[fontname="Helvetica",fontsize=10,shape=box,style="filled,rounded",fillcolor="#eef3fa",color="#2a4d7a"]; edge[color="#333333",fontname="Helvetica",fontsize=8];
+subgraph cluster_f { label="Fuentes"; style="rounded"; color="#9aa5b1"; fontname="Helvetica";
+ pos[label="Punto de venta\n(tickets, inventario)"]; red[label="Redes y Mercado Libre\n(comentarios)"]; stand[label="App de stand\n(voz, fotos)"]; pub[label="Fuentes públicas\nHanteo, conciertos,\nBuen Fin, tipo de cambio"]; }
+subgraph cluster_dl { label="Data Lake"; style="rounded"; color="#9aa5b1"; fontname="Helvetica";
+ raw[label="RAW (bronce)\nwav · csv · png",fillcolor="#e8c39e"]; proc[label="PROCESSED (plata)\nparquet · npz",fillcolor="#d5d8dc"]; cur[label="CURATED (oro)\nparquet · json",fillcolor="#f7dc6f"]; }
+subgraph cluster_m { label="Motor analítico (Python)"; style="rounded"; color="#9aa5b1"; fontname="Helvetica";
+ e1[label="Etapa 1\nτ tendencia · Holt-Winters\nEOQ + SS · IRC y ABC",fillcolor="#d6eaf8"];
+ e2[label="Etapa 2\nDemanda censurada · K-means\nGradient Boosting Poisson\nNivel objetivo",fillcolor="#d5f5e3"];
+ e3[label="Etapa 3\nAudio · texto · imágenes\nPCA · NMF · ICA · LDA\nAR · SARIMAX",fillcolor="#fdebd0"]; }
+api[label="API REST\n(FastAPI)",fillcolor="#d6eaf8"]; tab[label="Tablero del dueño\norden de compra · alertas\ntemas de quejas · pronóstico",fillcolor="#d6eaf8"];
+pos->raw; red->raw; stand->raw; pub->raw; raw->proc[label="limpia y\nextrae"]; proc->e1; proc->e2; proc->e3; e1->cur; e2->cur; e3->cur; cur->api->tab; }
