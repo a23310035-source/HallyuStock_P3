@@ -1,0 +1,13 @@
+datos,representacion,dimensiones,clasificador,exactitud,t_entrenamiento_s,t_prediccion_ms
+Imágenes (HOG),Originales,1764,Regresión logística,86.3,0.534,6.0
+Imágenes (HOG),Originales,1764,k-NN (k=5),79.0,0.022,171.7
+Imágenes (HOG),PCA 90 %,209,Regresión logística,84.0,0.985,8.8
+Imágenes (HOG),PCA 90 %,209,k-NN (k=5),79.3,0.727,16.5
+Imágenes (HOG),LDA,9,Regresión logística,80.0,0.685,6.6
+Imágenes (HOG),LDA,9,k-NN (k=5),82.7,1.051,32.0
+Audio (32 rasgos),Originales,32,Regresión logística,93.3,0.026,1.1
+Audio (32 rasgos),Originales,32,k-NN (k=5),62.2,0.004,16.6
+Audio (32 rasgos),PCA 90 %,12,Regresión logística,83.3,0.029,1.0
+Audio (32 rasgos),PCA 90 %,12,k-NN (k=5),65.6,0.004,2.8
+Audio (32 rasgos),LDA,9,Regresión logística,93.3,0.026,1.4
+Audio (32 rasgos),LDA,9,k-NN (k=5),91.1,0.006,4.0

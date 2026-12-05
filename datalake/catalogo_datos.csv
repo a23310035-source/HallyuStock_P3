@@ -1,0 +1,51 @@
+nombre,zona,origen,tipo,formato,archivos,tamano_kb,fecha,responsable,descripcion
+raw/audio,raw,"Free Spoken Digit Dataset (GitHub, Jackson et al.)",audio,wav,300,2032.5,2026-12-04,Emmanuel Mendoza Guzmán,Clip wav 8 kHz de un dígito hablado (comando de voz)
+raw/historico_etapa1/catalogo_kpop.csv,raw,HallyuStock avance 1 (demo_hallyustock.py),serie mensual,csv,1,1.2,2026-12-05,Emmanuel Mendoza Guzmán,Historial mensual de 12 SKU y catálogo del primer avance
+raw/historico_etapa1/ventas_kpop.csv,raw,HallyuStock avance 1 (demo_hallyustock.py),serie mensual,csv,1,13.3,2026-12-05,Emmanuel Mendoza Guzmán,Historial mensual de 12 SKU y catálogo del primer avance
+raw/imagenes/Abrigo,raw,Fashion-MNIST (Zalando Research),imagen,png,100,58.0,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Bolsa,raw,Fashion-MNIST (Zalando Research),imagen,png,100,54.7,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Botín,raw,Fashion-MNIST (Zalando Research),imagen,png,100,50.0,2026-12-05,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Bot├¡n,raw,Fashion-MNIST (Zalando Research),imagen,png,100,50.0,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Camisa,raw,Fashion-MNIST (Zalando Research),imagen,png,100,59.5,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Pantalón,raw,Fashion-MNIST (Zalando Research),imagen,png,100,38.9,2026-12-05,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Pantal├│n,raw,Fashion-MNIST (Zalando Research),imagen,png,100,39.7,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Playera,raw,Fashion-MNIST (Zalando Research),imagen,png,100,55.9,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Sandalia,raw,Fashion-MNIST (Zalando Research),imagen,png,100,41.0,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Sudadera,raw,Fashion-MNIST (Zalando Research),imagen,png,100,57.9,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Tenis,raw,Fashion-MNIST (Zalando Research),imagen,png,100,39.4,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/Vestido,raw,Fashion-MNIST (Zalando Research),imagen,png,100,47.5,2026-12-04,Emmanuel Mendoza Guzmán,PNG 28x28 originales por clase de producto
+raw/imagenes/_fashion_mnist_gz/t10k-images-idx3-ubyte.gz,raw,"Fashion-MNIST (Zalando Research, GitHub)",imagen,gz,1,4318.5,2026-12-04,Emmanuel Mendoza Guzmán,Archivos idx originales comprimidos
+raw/imagenes/_fashion_mnist_gz/t10k-labels-idx1-ubyte.gz,raw,"Fashion-MNIST (Zalando Research, GitHub)",imagen,gz,1,5.0,2026-12-04,Emmanuel Mendoza Guzmán,Archivos idx originales comprimidos
+raw/mercado_hanteo/hanteo_album_anual.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.5,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_album_historico.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,32.6,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_album_mensual.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.4,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_album_semanal.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.3,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_digital_anual.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.6,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_digital_mensual.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.8,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_digital_semanal.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,6.7,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/mercado_hanteo/hanteo_world_semanal.csv,raw,"Hanteo Chart, extraído con kstore-analytics/src/scraper.py",ranking de ventas,csv,1,4.5,2026-12-05,Emmanuel Mendoza Guzmán,"Rankings reales de ventas de álbum físico, digital y mundial"
+raw/series/calendario_eventos.csv,raw,Agendas públicas de conciertos y El Buen Fin / Hot Sale,calendario,csv,1,0.5,2026-12-04,Emmanuel Mendoza Guzmán,Eventos conocidos de antemano (variables exógenas)
+raw/series/ventas_diarias.csv,raw,Generador src/generar_datos_p3.py o ventas reales,serie de tiempo,csv,1,19.2,2026-12-04,Emmanuel Mendoza Guzmán,Unidades vendidas por día ene-2023 a oct-2026
+raw/texto/comentarios_clientes.csv,raw,Redes de la tienda (generador src/generar_datos_p3.py),texto,csv,1,111.5,2026-12-04,Emmanuel Mendoza Guzmán,"600 comentarios con canal, categoría y sentimiento"
+processed/audio_caracteristicas.parquet,processed,Notebook 5.1,matriz numérica,parquet,1,70.3,2026-12-05,Emmanuel Mendoza Guzmán,"300 clips x 32 rasgos: 13 MFCC, RMS, ZCR y centroide (media y desviación)"
+processed/imagenes_hog.parquet,processed,Notebook 5.3,matriz numérica,parquet,1,12149.8,2026-12-05,Emmanuel Mendoza Guzmán,"Descriptores HOG (1,764 por imagen) y clase"
+processed/imagenes_pixeles_64.npz,processed,Notebook 5.3,matriz numérica,npz,1,7982.6,2026-12-05,Emmanuel Mendoza Guzmán,"1,000 imágenes 64x64 en gris vectorizadas (4,096 píxeles) y etiqueta"
+processed/mercado_hanteo_artistas.parquet,processed,Notebook 6,matriz numérica,parquet,1,10.7,2026-12-05,Emmanuel Mendoza Guzmán,Artistas x 8 variables de ventas de Hanteo (log)
+processed/serie_ventas_diarias.parquet,processed,Notebook 7,serie de tiempo,parquet,1,15.1,2026-12-05,Emmanuel Mendoza Guzmán,Serie diaria con frecuencia fija y días faltantes en 0
+processed/texto_limpio.parquet,processed,Notebook 5.2,texto limpio,parquet,1,46.4,2026-12-05,Emmanuel Mendoza Guzmán,"Comentarios en minúsculas, sin acentos, sin stopwords y con stemming"
+processed/texto_tfidf.parquet,processed,Notebook 5.2,matriz numérica,parquet,1,565.1,2026-12-05,Emmanuel Mendoza Guzmán,"Matriz TF-IDF (unigramas y bigramas, min_df = 3)"
+curated/audio_pca_cargas.csv,curated,Notebook 6,cargas,csv,1,0.7,2026-12-05,Emmanuel Mendoza Guzmán,Cargas de PC1 y PC2 por variable de audio
+curated/audio_pca_componentes.parquet,curated,Notebook 6,componentes,parquet,1,41.8,2026-12-05,Emmanuel Mendoza Guzmán,Proyección de los clips en los componentes que explican el 90 %
+curated/clasificadores_original_pca_lda.csv,curated,Notebook 6.3,métricas,csv,1,0.8,2026-12-05,Emmanuel Mendoza Guzmán,"Exactitud y tiempos con datos originales, PCA y LDA"
+curated/ica_recuperada_3_jackson_0.wav,curated,Notebook 6.2,audio,wav,1,12.5,2026-12-05,Emmanuel Mendoza Guzmán,Señal separada por FastICA
+curated/ica_recuperada_5_yweweler_0.wav,curated,Notebook 6.2,audio,wav,1,12.5,2026-12-05,Emmanuel Mendoza Guzmán,Señal separada por FastICA
+curated/ica_recuperada_8_nicolas_0.wav,curated,Notebook 6.2,audio,wav,1,12.5,2026-12-05,Emmanuel Mendoza Guzmán,Señal separada por FastICA
+curated/mercado_pca_artistas.csv,curated,Notebook 6,componentes,csv,1,2.7,2026-12-05,Emmanuel Mendoza Guzmán,Proyección de los artistas en PC1-PC3
+curated/metricas_arima.csv,curated,Notebook 7.5,métricas,csv,1,0.3,2026-12-05,Emmanuel Mendoza Guzmán,"AIC, MAE, RMSE y Ljung-Box de los modelos ARIMA/SARIMA"
+curated/pronostico_nov2026.json,curated,Notebook 7.5,pronóstico,json,1,0.3,2026-12-05,Emmanuel Mendoza Guzmán,Resumen del pronóstico mensual para el tablero
+curated/pronostico_nov2026.parquet,curated,Notebook 7.5,pronóstico,parquet,1,3.3,2026-12-05,Emmanuel Mendoza Guzmán,Pronóstico diario de noviembre 2026 con IC 95 %
+curated/pruebas_estacionariedad.csv,curated,Notebook 7.4,métricas,csv,1,0.2,2026-12-05,Emmanuel Mendoza Guzmán,Pruebas ADF y KPSS de la serie original y diferenciada
+curated/tabla_comparativa_reduccion.csv,curated,Notebook 6,resumen,csv,1,0.7,2026-12-05,Emmanuel Mendoza Guzmán,"Tabla comparativa PCA, NMF, ICA y LDA"
+curated/texto_comentarios_tema.parquet,curated,Notebook 6.1,asignación,parquet,1,11.5,2026-12-05,Emmanuel Mendoza Guzmán,Tema dominante de cada comentario (para el tablero)
+curated/texto_temas_nmf.json,curated,Notebook 6.1,temas,json,1,1.8,2026-12-05,Emmanuel Mendoza Guzmán,Seis temas NMF con sus 10 palabras y número de comentarios
+curated/tiempos_ejecucion.csv,curated,Notebook,métricas,csv,1,0.5,2026-12-05,Emmanuel Mendoza Guzmán,Tiempo de ejecución de cada paso

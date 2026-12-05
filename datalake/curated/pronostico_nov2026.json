@@ -1,0 +1,14 @@
+{
+  "modelo": "SARIMAX(1,1,1)(1,1,1)7 + eventos",
+  "mes": "2026-11",
+  "unidades_esperadas": 1234,
+  "intervalo_95": [
+    1105,
+    1357
+  ],
+  "octubre_2026_real": 1211,
+  "noviembre_2025_real": 1226,
+  "dias_buen_fin": 301.0,
+  "dia_pico": "2026-11-14",
+  "pico": 71.3
+}

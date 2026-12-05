@@ -1,0 +1,5 @@
+Técnica,Tipo de dato,Dimensiones antes,Dimensiones después,Supervisada,Hallazgo principal para el proyecto
+PCA,Audio (rasgos) e imágenes (HOG),"32 / 1,764",12 / 239 (90 % var.),No,La información de los comandos de voz cabe en 12 ejes; en las fotos basta 14% de las dimensiones.
+NMF,Texto (TF-IDF),706,6 temas,No,"Encuentra 6 temas de comentarios (pureza 99% contra la etiqueta manual): envíos, daños, preventas, atención, precio y elogios."
+ICA,Audio (3 voces mezcladas),3 mezclas,3 fuentes,No,Separa voces simultáneas con |r| medio 1.00 (PCA 0.71): viable para comandos en stands ruidosos.
+LDA,Imágenes (HOG) y audio,"1,764 / 32",9 / 9,Sí,Con 9 dimensiones clasifica fotos con 83 % y dígitos con 93 % de exactitud.

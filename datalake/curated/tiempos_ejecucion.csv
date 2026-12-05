@@ -1,0 +1,15 @@
+,segundos
+5.1 extracción de audio (300 clips),8.412
+6.1 NMF imágenes (16 partes),5.591
+"5.3 imágenes: resize + HOG (1,000)",3.15
+"7.5 pronóstico nov-2026 + 2,000 simulaciones",2.94
+"7.5 ajuste SARIMAX(1,1,1)(1,1,1)7 + eventos",2.489
+"7.5 ajuste ARIMA(14,1,1)",1.385
+6 PCA (audio + HOG),1.151
+"7.5 ajuste SARIMA(1,1,1)(1,1,1)7",0.844
+5.2 limpieza + TF-IDF (600 comentarios),0.344
+"7.5 ajuste ARIMA(2,1,2)",0.265
+6.1 NMF texto (k = 3..8),0.091
+6 PCA mercado Hanteo,0.027
+6.2 FastICA (3 señales),0.01
+7.3 AR(14),0.006

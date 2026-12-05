@@ -1,0 +1,4 @@
+serie,estadistico,p_valor,rezagos,valor_critico_5,estacionaria,KPSS_p (H0: estacionaria)
+original,-4.713,0.0001,22,-2.864,Sí,0.01
+diferencia d=1,-12.712,0.0,20,-2.864,Sí,0.1
+d=1 + diferencia estacional D=1 (s=7),-15.773,0.0,22,-2.864,Sí,0.1

@@ -1,0 +1,98 @@
+{
+  "T0": {
+    "nombre": "Preventa y disponibilidad",
+    "palabras": [
+      "preventa",
+      "version",
+      "apartar",
+      "quiero apartar",
+      "quiero",
+      "comeback",
+      "album",
+      "agotado",
+      "apartar version",
+      "digipack"
+    ],
+    "comentarios": 108
+  },
+  "T1": {
+    "nombre": "Envío y entrega",
+    "palabras": [
+      "envio",
+      "paquete",
+      "paqueteria",
+      "guia",
+      "dias",
+      "tardo",
+      "dan solucion",
+      "dias dan",
+      "dejo",
+      "solucion envio"
+    ],
+    "comentarios": 109
+  },
+  "T2": {
+    "nombre": "Elogio y experiencia",
+    "palabras": [
+      "original",
+      "tienda",
+      "bonita",
+      "comprar",
+      "excelente",
+      "stand",
+      "bonita mercancia",
+      "fui",
+      "increible bonita",
+      "fui stand"
+    ],
+    "comentarios": 128
+  },
+  "T3": {
+    "nombre": "Precio y promociones",
+    "palabras": [
+      "precio",
+      "promocion",
+      "descuento",
+      "buen",
+      "intereses",
+      "buen precio",
+      "increible buen",
+      "promocion photocards",
+      "photocards estuvo",
+      "photocards"
+    ],
+    "comentarios": 95
+  },
+  "T4": {
+    "nombre": "Producto dañado",
+    "palabras": [
+      "venia",
+      "cambio",
+      "rayada",
+      "doblada",
+      "poster",
+      "album",
+      "devolucion cambio",
+      "portada album",
+      "devolucion",
+      "venia rayada"
+    ],
+    "comentarios": 77
+  },
+  "T5": {
+    "nombre": "Atención al cliente",
+    "palabras": [
+      "atencion",
+      "rapido",
+      "atencion cliente",
+      "excelente atencion",
+      "problema",
+      "cliente",
+      "resolvieron",
+      "resolvieron problema",
+      "problema rapido",
+      "libre"
+    ],
+    "comentarios": 83
+  }
+}
